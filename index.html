@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porsche</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="/assets/imagens/image.webp">
+</head>
+<body>
+    <header class="container-fluid py-3 text-black text-center">
+        <h1 class="fs-4 fw-normal">PORSCHE</h1>
+    </header>
+
+    <main>
+        <section class="faixa-destaque d-flex justify-content-center align-items-center position-relative">
+            <h2 class="titulo-gt3 position-absolute top-50 start-50 translate-middle mb-0">GT3</h2>
+            <img class="imagem-porsche img-fluid position-relative z-2" src="/assets/imagens/porscheGT3rs.avif" alt="Porsche GT3 RS">
+        </section>
+
+        <section class="container py-5">
+            <div class="row">
+                <div class="col-md-6">
+                    <h3 class="fs-3 fw-bold">Design</h3>
+                    <p>O Porsche GT3 RS apresenta um design aerodinâmico e agressivo, com linhas fluidas e detalhes que destacam sua performance. Cada elemento é cuidadosamente projetado para otimizar a eficiência aerodinâmica e proporcionar uma experiência de condução emocionante.</p>
+                </div>
+                <div class="col-md-6">
+                    <h3 class="fs-3 fw-bold">Performance</h3>
+                    <p>Equipado com um motor de alta performance, o GT3 RS oferece aceleração impressionante e manuseio preciso. Com tecnologias avançadas de suspensão e freios, este carro é capaz de enfrentar curvas desafiadoras com confiança e estabilidade.</p>
+                </div>
+            </div>
+     </section>
+        <section class="secao-configurador py-5">
+            <div class="container-fluid px-3 px-lg-5">
+                <h2 id="titulo-configurador" class="titulo-configurador display-4 fw-normal text-center mb-5">CONFIGURE SUA GT3</h2>
+
+                <div class="row g-4">
+                    <div class="col-12 col-xl-8">
+                        <div class="area-visualizacao position-relative">
+                            <div id="visualizacao" class="modelo-3d">
+                                <span class="texto-reserva">Porsche 911 GT3 </span>
+                            </div>
+                            <p class="dica-arraste position-absolute bottom-0 start-50 translate-middle-x mb-3">Arraste para girar o veículo</p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-xl-4">
+                        <aside class="painel-personalizacao p-4" aria-labelledby="titulo-personalizacao">
+                            <h3 id="titulo-personalizacao" class="h4 mb-4">Personalização</h3>
+                            <div class="grupo-personalizacao mb-4">
+                                <legend class="h6">Ângulo do veículo</legend>
+                                <div id="controles-camera" class="d-flex flex-wrap gap-2">
+                                    <button id="angulo-frontal" class="btn btn-outline-dark btn-sm" type="button" data-angulo="frontal">Frontal</button>
+                                    <button id="angulo-lateral" class="btn btn-outline-dark btn-sm" type="button" data-angulo="lateral">Lateral</button>
+                                    <button id="angulo-traseiro" class="btn btn-outline-dark btn-sm" type="button" data-angulo="traseiro">Traseira</button>
+                                    <button id="angulo-superior" class="btn btn-outline-dark btn-sm" type="button" data-angulo="superior">Superior</button>
+                                    <button id="angulo-360" class="btn btn-dark btn-sm" type="button" data-angulo="360">360°</button>
+                                </div>
+                            </div>
+                            <div class="grupo-personalizacao mb-0">
+                                <legend class="h6">Cor externa</legend>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <button class="opcao-cor cor-branca" type="button"  data-cor="branca"></button>
+                                    <button class="opcao-cor cor-vermelha" type="button"  data-cor="vermelha"></button>
+                                    <button class="opcao-cor cor-preta" type="button"  data-cor="preta"></button>
+                                    <button class="opcao-cor cor-cinza" type="button"  data-cor="cinza"></button>
+                                    <button class="opcao-cor cor-azul" type="button" data-cor="azul"></button>
+                                    <button class="opcao-cor cor-laranja" type="button"  data-cor="laranja"></button>
+                                    <button class="opcao-cor cor-roxo" type="button" data-cor="roxo"></button>
+                                    <button class="opcao-cor cor-rosa" type="button" data-cor="rosa"></button>
+                                </div>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="importmap">
+    {
+    "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.182.0/build/three.module.js",
+        "three/": "https://cdn.jsdelivr.net/npm/three@0.182.0/",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.182.0/examples/jsm/"
+    }
+    }
+</script>
+
+<script type="module" src="js/script.js"></script>
+
+</body>
+</html>
+
