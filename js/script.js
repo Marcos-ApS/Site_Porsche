@@ -2,6 +2,10 @@
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { randFloatSpread } from 'three/src/math/MathUtils.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+const loader = new GLTFLoader();
+
+loader.setMeshoptDecoder(MeshoptDecoder);
 
 const visor = document.getElementById('visualizacao');
 const botoesAngulo = document.querySelectorAll('[data-angulo]');
@@ -52,15 +56,18 @@ function posicionarVista(deslocamento, vistaSuperior = false, elevarCarro = fals
 
 
 
-new GLTFLoader().load('/assets/Model_3D/2022_porsche_911_gt3_azul.glb',({ scene: carro }) => {
+loader.load('/assets/Model_3D/porsche_otimizado.glb', ({ scene: carro }) => {
         scale = window.innerWidth < 440 ? 40 : 75;
         carro.scale.set(scale, scale, scale);
         cena.add(carro);
         carro.position.set(0, -15, -10);
         porsche = carro;
+        visor.querySelector('.texto-reserva')?.remove();
         new THREE.Box3().setFromObject(porsche).getCenter(centroCarro);
         posicionarVista([0, 1.2, 7], false, true);
         if (corSelecionada) pintarCarro(corSelecionada);
+    }, undefined, (erro) => {
+        console.error('Erro ao carregar Porsche:', erro);
     });
 
 function redimensionar() {
