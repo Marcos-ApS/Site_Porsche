@@ -123,21 +123,18 @@ const cores = {
 };
 
 function pintarCarro(cor) {
-    
     porsche.traverse((objeto) => {
-        if (!objeto.isMesh) return;
+        if (!objeto.isMesh || !objeto.name.toLowerCase().startsWith('body_')) return;
 
         const materiais = Array.isArray(objeto.material)
             ? objeto.material
             : [objeto.material];
 
         materiais.forEach((material) => {
-            const nomeMaterial = material.name.toLowerCase();
-            if (nomeMaterial === 'body' || nomeMaterial.includes('paint')) {
-                material.vertexColors = false;
-                material.color.set(cor);
-                material.needsUpdate = true;
-            }
+            material.map = null;
+            material.vertexColors = false;
+            material.color.set(cor);
+            material.needsUpdate = true;
         });
     });
 }
