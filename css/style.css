@@ -20,6 +20,32 @@ body {
     font-family: "Porsche Next", "Arial Narrow", Arial, sans-serif;
 }
 
+.rodape {
+    background: var(--porsche-dark-gray);
+    color: #fff;
+}
+
+.rodape small {
+    color: #bdbdbd;
+    font-size: 0.75rem;
+}
+
+nav{
+    z-index: 1000;
+    width: max-content;
+    justify-content: center;
+    margin-top: 2.5em;
+}
+header{
+    flex-direction: row;
+}
+nav .btn {
+    font-family: "Porsche Next", "Arial Narrow", Arial, sans-serif;
+    font-size: clamp(0.27rem, 1vw, 0.9rem);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
 .faixa-destaque {
     background: #ffffff;
     margin-top: 18vw;
@@ -28,7 +54,7 @@ body {
 .titulo-gt3 {
     z-index: 1;
     font-family: "Porsche Next", "Arial Narrow", Arial, sans-serif;
-    font-size: clamp(10rem, 27vw , 25rem);
+    font-size: clamp(8rem, 27vw , 25rem);
     font-weight: 700;
     background: linear-gradient(to bottom, var(--porsche-dark-gray) 15%, var(--porsche-light-gray) 25%, var(--porsche-gray) 50%, var(--porsche-gray) 100%);
     background-clip: text;
@@ -121,11 +147,79 @@ body {
 .cor-roxo { background: var(--porsche-roxo); }
 .cor-rosa { background: var(--porsche-rosa); }
 
+.secao-especificacoes {
+    max-width: 90%;
+}
+
+.titulo-especificacoes {
+    margin: 0;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid #999;
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.grade-especificacoes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.item-especificacao {
+    min-width: 0;
+    margin: 1rem 0;
+    padding: 0.15rem 1.25rem;
+    border-right: 1px solid #bdbdbd;
+}
+
+.item-especificacao:nth-child(3n) {
+    border-right: 0;
+}
+
+.item-especificacao span {
+    display: block;
+    margin-bottom: 0.2rem;
+    color: #555;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.item-especificacao h4 {
+    margin: 0;
+    font-size: clamp(1.1rem, 2vw, 1.55rem);
+    font-weight: 700;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
 @media (max-width: 575.98px) {
     .area-visualizacao {
         min-height: 480px;
         height: 65vh;
     }
+
+    .grade-especificacoes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .item-especificacao {
+        padding-inline: 0.75rem;
+    }
+
+    .item-especificacao:nth-child(3n) {
+        border-right: 1px solid #bdbdbd;
+    }
+
+    .item-especificacao:nth-child(2n) {
+        border-right: 0;
+    }
+    header h1{
+        display: none;
+    }
+    
 }
 
 

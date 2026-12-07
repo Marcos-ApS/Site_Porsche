@@ -3,35 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Porsche</title>
+    <title>Porsche 911 GT3</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="/assets/imagens/image.webp">
 </head>
 <body>
-    <header class="container-fluid py-3 text-black text-center">
-        <h1 class="fs-4 fw-normal">PORSCHE</h1>
+    <header class="position-relative d-flex container-fluid py-3 px-4 text-black justify-content-start align-items-center">
+        <h1 class="fs-4 fw-normal mb-0">PORSCHE</h1>
+        <nav class="position-fixed start-50 translate-middle d-flex gap-2 bg-dark py-2 px-3 rounded-pill shadow-sm">
+            <button class="btn text-white rounded-pill btn-sm" onclick="window.location.href='#home'">Home</button>
+            <button class="btn text-white rounded-pill btn-sm" onclick="window.location.href='#configurar'">Configurar</button>
+            <button class="btn text-white rounded-pill btn-sm" onclick="window.location.href='#especificacoes'">Especificações</button>
+        </nav>
     </header>
 
     <main>
-        <section class="faixa-destaque d-flex justify-content-center align-items-center position-relative">
-            <h2 class="titulo-gt3 position-absolute top-50 start-50 translate-middle mb-0">GT3</h2>
-            <img class="imagem-porsche img-fluid position-relative z-2" src="/assets/imagens/porscheGT3rs.avif" alt="Porsche GT3 RS">
-        </section>
-
-        <section class="container py-5">
-            <div class="row">
-                <div class="col-md-6">
-                    <h3 class="fs-3 fw-bold">Design</h3>
-                    <p>O Porsche GT3 RS apresenta um design aerodinâmico e agressivo, com linhas fluidas e detalhes que destacam sua performance. Cada elemento é cuidadosamente projetado para otimizar a eficiência aerodinâmica e proporcionar uma experiência de condução emocionante.</p>
-                </div>
-                <div class="col-md-6">
-                    <h3 class="fs-3 fw-bold">Performance</h3>
-                    <p>Equipado com um motor de alta performance, o GT3 RS oferece aceleração impressionante e manuseio preciso. Com tecnologias avançadas de suspensão e freios, este carro é capaz de enfrentar curvas desafiadoras com confiança e estabilidade.</p>
+        <section id="home">
+            <div class = "faixa-destaque d-flex justify-content-center align-items-center position-relative">
+                <h2 class="titulo-gt3 position-absolute top-50 start-50 translate-middle mb-0">GT3</h2>
+                <img class="imagem-porsche img-fluid position-relative z-2" src="/assets/imagens/porscheGT3rs.avif" alt="Porsche GT3 RS">
+            </div>
+            <div class="container py-5">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h3 class="fs-3 fw-bold">Design</h3>
+                        <p>O Porsche GT3 RS apresenta um design aerodinâmico e agressivo, com linhas fluidas e detalhes que destacam sua performance. Cada elemento é cuidadosamente projetado para otimizar a eficiência aerodinâmica e proporcionar uma experiência de condução emocionante.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h3 class="fs-3 fw-bold">Performance</h3>
+                        <p>Equipado com um motor de alta performance, o GT3 RS oferece aceleração impressionante e manuseio preciso. Com tecnologias avançadas de suspensão e freios, este carro é capaz de enfrentar curvas desafiadoras com confiança e estabilidade.</p>
+                    </div>
                 </div>
             </div>
-     </section>
-        <section class="secao-configurador py-5">
+        </section>
+        <section id = "configurar" class="secao-configurador py-5">
             <div class="container-fluid px-3 px-lg-5">
                 <h2 id="titulo-configurador" class="titulo-configurador display-4 fw-normal text-center mb-5">CONFIGURE SUA GT3</h2>
 
@@ -76,7 +82,23 @@
                 </div>
             </div>
         </section>
+        <section id="especificacoes" class="secao-especificacoes container py-5" aria-labelledby="titulo-especificacoes">
+            <h3 id="titulo-especificacoes" class="titulo-especificacoes">Especificações</h3>
+            <div class="grade-especificacoes">
+                <article class="item-especificacao"><span>Motor</span><h4>4.0 L Flat-Six</h4></article>
+                <article class="item-especificacao"><span>Potência</span><h4>502 HP</h4></article>
+                <article class="item-especificacao"><span>0–100 km/h</span><h4>3,4 s</h4></article>
+                <article class="item-especificacao"><span>Velocidade máxima</span><h4>318 km/h</h4></article>
+                <article class="item-especificacao"><span>Transmissão</span><h4>7 velocidades PDK</h4></article>
+                <article class="item-especificacao"><span>Torque</span><h4>470 Nm</h4></article>
+            </div>
+        </section>
     </main>
+
+    <footer class="rodape text-center py-4">
+        <p class="mb-1 fw-bold">PORSCHE 911 GT3</p>
+        <small>Projeto demonstrativo</small>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     <script type="importmap">
