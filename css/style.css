@@ -41,7 +41,7 @@ header{
 }
 nav .btn {
     font-family: "Porsche Next", "Arial Narrow", Arial, sans-serif;
-    font-size: clamp(0.27rem, 1vw, 0.9rem);
+    font-size: clamp(0.5rem, 1vw, 0.9rem);
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
